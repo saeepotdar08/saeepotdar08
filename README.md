@@ -1,6 +1,6 @@
 ## Hi there 👋
 # 💫 About Me:
-🎓 First-year B.Tech CSE student.<br><br><br><br>🌱 Exploring programming and software development.<br><br><br><br>🔭 Learning by building projects and experimenting with ideas.<br><br><br><br>🤝 Open to collaborating, learning, and connecting with fellow developers.<br><br><br><br>⚡ Curious about technology and always up for a new challenge.
+🎓 First-year B.Tech CSE student.<br>🌱 Exploring programming and software development.<br>🔭 Learning by building projects and experimenting with ideas.<br>🤝 Open to collaborating, learning, and connecting with fellow developers.<br>⚡ Curious about technology and always up for a new challenge.
 
 
 # 💻 Tech Stack:
